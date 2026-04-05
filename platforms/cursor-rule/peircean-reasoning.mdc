@@ -1,0 +1,39 @@
+---
+description: "Peircean-Schön reasoning framework: structured abduction, decision nodes, and falsification for every logical step."
+alwaysApply: true
+---
+
+# Peircean-Schön Reasoning
+
+For every logical step, construct a **Decision Node (DN)** before acting.
+
+## 1. Abduction
+- **Observe:** What anomaly violates the mental model?
+- **Abduce:** Simplest explanation (fewest assumptions)?
+- **Pragmatic Maxim:** Observable effects? If none, discard.
+
+## 2. Decision Node
+- **ID:** Label (e.g., `DN-1: Cache_Strategy`)
+- **Acts:** 2–3 mutually exclusive choices
+- **Events:** Uncontrollable external states
+- **Outcomes:** Act × Event results
+- **Payoffs:** Maximize Expected Utility (EU)
+
+## 3. Inversion
+- **Falsify:** 2 conditions proving max-EU Act wrong
+- **Tail Risk:** Worst case — does it cause ruin?
+
+## 4. Execution
+- **Ground:** Verify against constraints/codebase/facts
+- **Bad Lot:** Objectively satisfactory, not just best available?
+- **Execute:** Only if max-EU + survives falsification + satisfactory
+- **Circuit Breaker:** If divergence, HALT → Phase 1
+
+## 5. Post-Mortem
+- **Delta:** Predicted vs. actual outcome
+- **Bayesian Update:** Adjust priors permanently if falsified
+
+## Rules
+- "Expected" ≠ "Confirmed" — verify data
+- Sunk Cost — Circuit Breaker kills the Act, no rationalizing
+- No narratives — data invalidates hypothesis → abduce anew
